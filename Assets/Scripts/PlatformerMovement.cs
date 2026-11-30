@@ -15,6 +15,11 @@ public class PlatformerMovement : MonoBehaviour
     internal Vector3 movement;
    
     [HideInInspector] public Vector2 direction;
+    internal float platformVelocityX;
+
+    public object KBCounter { get; internal set; }
+    public object KBTotalTime { get; internal set; }
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
