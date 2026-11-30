@@ -21,6 +21,7 @@ public class PlatformerMovement : MonoBehaviour
 
     private float _movement;
     private int jumpsRemaining;
+    internal Vector3 direction;
 
     void Start()
     {
