@@ -982,7 +982,7 @@ GameObject:
   - component: {fileID: 666417668}
   - component: {fileID: 666417667}
   m_Layer: 6
-  m_Name: TempTilemap
+  m_Name: Foreground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
