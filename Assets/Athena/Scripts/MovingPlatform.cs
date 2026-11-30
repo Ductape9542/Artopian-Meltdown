@@ -40,17 +40,14 @@ public class MovingPlatform : MonoBehaviour
         }
     }
 
-    private void OnCollisionStay2D(Collision2D collision)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            foreach (ContactPoint2D contact in collision.contacts)
+            // Check if the player is actually above the platform
+            if (collision.transform.position.y > transform.position.y)
             {
-                if (contact.normal.y < -0.5f)
-                {
-                    currentPlayer = collision.gameObject.GetComponent<PlatformerMovement>();
-                    break;
-                }
+                currentPlayer = collision.gameObject.GetComponentInParent<PlatformerMovement>();
             }
         }
     }
