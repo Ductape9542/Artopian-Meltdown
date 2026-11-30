@@ -26,3 +26,8 @@ public class NewMonoBehaviourScript : MonoBehaviour
         }
     }
 }
+
+internal class PlayerMovement
+{
+    public static bool KnockFromRight { get; internal set; }
+}
