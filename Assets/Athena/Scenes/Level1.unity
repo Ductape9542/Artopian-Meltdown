@@ -5109,7 +5109,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c01bd2399dc3b484ea54f333fb598496, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Lever
-  oneTimeUse: 0
+  oneTimeUse: 1
   onLeverActivated:
     m_PersistentCalls:
       m_Calls:
