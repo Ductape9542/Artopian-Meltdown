@@ -9,6 +9,7 @@ public class PlatformerMovement : MonoBehaviour
     public float jumpHight;
     public int maxJumps = 2; // 2 = normal jump + 1 double jump
     public Rigidbody2D rb2d;
+    
 
     [Header("Knockback")]
     public Vector2 KBForce;
