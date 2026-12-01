@@ -4130,8 +4130,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0074fab52edf884469931157fdaba695, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlatformerMovement
-  movespeed: 10
-  jumpHight: 7
+  movespeed: 7
+  jumpHight: 10
   maxJumps: 2
   rb2d: {fileID: 701155327}
   KBForce: {x: 25, y: 15}
