@@ -5614,63 +5614,6 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     vectorLabel1_3: W
---- !u!1001 &3797919862386719062
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 4712140952493268233, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -10.96
-      objectReference: {fileID: 0}
-    - target: {fileID: 4712140952493268233, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -2.86598
-      objectReference: {fileID: 0}
-    - target: {fileID: 4712140952493268233, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4712140952493268233, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 4712140952493268233, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 4712140952493268233, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4712140952493268233, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4712140952493268233, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: -90
-      objectReference: {fileID: 0}
-    - target: {fileID: 4712140952493268233, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4712140952493268233, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046262289948481932, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
-      propertyPath: m_Name
-      value: Machine Style Change
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
 --- !u!1001 &5871088264706980071
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5740,7 +5683,6 @@ PrefabInstance:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 3797919862386719062}
   - {fileID: 948339969}
   - {fileID: 522893274}
   - {fileID: 710045368}
