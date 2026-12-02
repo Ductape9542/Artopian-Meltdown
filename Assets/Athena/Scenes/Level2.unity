@@ -7512,6 +7512,10 @@ MonoBehaviour:
   movespeed: 7
   jumpHight: 10
   maxJumps: 2
+  doubleJumpDelay: 0.25
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 64
   rb2d: {fileID: 1084671364}
   KBForce: {x: 25, y: 15}
   KBCounter: 0
