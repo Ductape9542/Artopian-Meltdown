@@ -8,9 +8,8 @@ public class PlatformerMovement : MonoBehaviour
     public float movespeed;
     public float jumpHight;
     public int maxJumps = 2; // 2 = normal jump + 1 double jump
-    public float doubleJumpDelay = 0.25f; // Time before holding Space triggers the double jump
-    public LayerMask groundLayer; // Set this to your Ground layer in the Inspector
     public Rigidbody2D rb2d;
+    
 
     [Header("Knockback")]
     public Vector2 KBForce;
@@ -23,9 +22,7 @@ public class PlatformerMovement : MonoBehaviour
 
     private float _movement;
     private int jumpsRemaining;
-    private bool isGrounded;
-    private bool isJumpHeld;
-    private float lastJumpTime;
+    [HideInInspector] public Vector3 direction;
 
     void Start()
     {
@@ -51,73 +48,54 @@ public class PlatformerMovement : MonoBehaviour
         if (!canMove)
         {
             _movement = 0f;
+            direction = Vector3.zero;
             return;
         }
-        _movement = ctx.ReadValue<Vector2>().x * movespeed;
+
+        Vector2 input = ctx.ReadValue<Vector2>();
+        _movement = input.x * movespeed;
+
+        // Updates direction whenever the player presses left/right (or use 'direction = input;' if you want 0 when stopped)
+        if (input != Vector2.zero)
+        {
+            direction = new Vector3(input.x, input.y, 0f).normalized;
+        }
     }
 
     public void Jump(InputAction.CallbackContext ctx)
     {
-        if (ctx.started)
-        {
-            isJumpHeld = true;
+        if (!canMove) return;
 
-            if (canMove && jumpsRemaining > 0)
-            {
-                PerformJump();
-            }
-        }
-        else if (ctx.canceled)
+        // Activates immediately every time Space is pressed down, as long as jumps remain
+        if (ctx.started && jumpsRemaining > 0)
         {
-            isJumpHeld = false;
+            rb2d.linearVelocityY = jumpHight;
+            jumpsRemaining--;
+            platformVelocityX = 0f;
         }
     }
 
-    private void PerformJump()
-    {
-        rb2d.linearVelocityY = jumpHight;
-        jumpsRemaining--;
-        isGrounded = false;
-        platformVelocityX = 0f;
-        lastJumpTime = Time.time;
-    }
-
+    // Automatically reset jumps when landing on the top surface of any floor or platform
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        CheckGroundCollision(collision);
+        ResetJumpsOnGround(collision);
     }
 
     private void OnCollisionStay2D(Collision2D collision)
     {
         if (rb2d.linearVelocityY <= 0.1f)
         {
-            CheckGroundCollision(collision);
+            ResetJumpsOnGround(collision);
         }
     }
 
-    private void OnCollisionExit2D(Collision2D collision)
+    private void ResetJumpsOnGround(Collision2D collision)
     {
-        if (((1 << collision.gameObject.layer) & groundLayer) != 0)
-        {
-            isGrounded = false;
-
-            // If we walked off a ledge without jumping, consume the ground jump so only the double jump remains
-            if (jumpsRemaining == maxJumps)
-            {
-                jumpsRemaining = maxJumps - 1;
-            }
-        }
-    }
-
-    private void CheckGroundCollision(Collision2D collision)
-    {
-        if (((1 << collision.gameObject.layer) & groundLayer) == 0) return;
-
         foreach (ContactPoint2D contact in collision.contacts)
         {
+            // contact.normal.y > 0.5f means the surface is below the player's feet (not a wall or ceiling)
             if (contact.normal.y > 0.5f)
             {
-                isGrounded = true;
                 jumpsRemaining = maxJumps;
                 break;
             }
@@ -130,19 +108,6 @@ public class PlatformerMovement : MonoBehaviour
         {
             rb2d.linearVelocity = new Vector2(platformVelocityX, rb2d.linearVelocityY);
             return;
-        }
-
-        // Continuous jump + double jump while Space is held
-        if (isJumpHeld && jumpsRemaining > 0 && KBCounter <= 0)
-        {
-            if (isGrounded)
-            {
-                PerformJump();
-            }
-            else if (Time.time >= lastJumpTime + doubleJumpDelay)
-            {
-                PerformJump();
-            }
         }
 
         if (KBCounter <= 0)
@@ -172,8 +137,7 @@ public class PlatformerMovement : MonoBehaviour
         KBCounter = 0f;
         _movement = 0f;
         platformVelocityX = 0f;
-        isJumpHeld = false;
-        jumpsRemaining = isGrounded ? maxJumps : 0;
+        jumpsRemaining = maxJumps;
 
         if (rb2d != null)
         {

@@ -779,11 +779,11 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId: 0952c686-dbe5-4817-be97-61f8e7d1d75e
+  cloudProjectId: 5b85cfaa-34d4-41c7-8de2-ea7a490eb2fe
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: Artopian Meltdown
-  organizationId: ductape9542
+  projectName: Artopian-Meltdown
+  organizationId: connorcmcw-gmail-com
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
