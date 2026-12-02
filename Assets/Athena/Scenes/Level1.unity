@@ -4903,7 +4903,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
   pointA: {fileID: 438905302}
   pointB: {fileID: 442881431}
-  moveSpeed: 5
+  moveSpeed: 6
 --- !u!50 &1354983255
 Rigidbody2D:
   serializedVersion: 5
@@ -4930,7 +4930,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!1 &1397285315
 GameObject:
   m_ObjectHideFlags: 0
@@ -5509,7 +5509,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
   pointA: {fileID: 1107751428}
   pointB: {fileID: 618116161}
-  moveSpeed: 5
+  moveSpeed: 4.5
 --- !u!50 &2004172773
 Rigidbody2D:
   serializedVersion: 5
@@ -5536,7 +5536,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
