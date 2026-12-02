@@ -1011,6 +1011,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
+      - m_Target: {fileID: 1105387342}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   onExit:
     m_PersistentCalls:
       m_Calls: []
@@ -7519,6 +7531,7 @@ MonoBehaviour:
   KnockFromRight: 1
   canMove: 1
   platformVelocityX: 0
+  direction: {x: 0, y: 0, z: 0}
 --- !u!50 &1084671364
 Rigidbody2D:
   serializedVersion: 5
@@ -7639,7 +7652,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -9095717837082945937, guid: 207ee8102dd4143d288186ef0be518ee, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -12577,6 +12590,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 299816745}
     m_Modifications:
+    - target: {fileID: 838919220331983422, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 4712140952493268233, guid: ede64e32ba9c02942bc0cc34a1050628, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.03555298
