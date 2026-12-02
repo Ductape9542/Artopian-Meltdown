@@ -34933,7 +34933,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2c765b68fc67f8641a861f91a20164c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Door
-  openOffset: {x: 0, y: 5, z: 0}
+  openOffset: {x: 0, y: 3, z: 0}
   openSpeed: 5
   solidCollider: {fileID: 0}
   doorSprite: {fileID: 0}
