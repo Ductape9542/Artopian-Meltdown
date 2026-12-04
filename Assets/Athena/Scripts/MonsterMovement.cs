@@ -6,6 +6,14 @@ public class MonsterMovement : MonoBehaviour
     public float moveSpeed;
     public int patrolDestination;
 
+    private Vector3 initialScale;
+
+    void Start()
+    {
+        // Saves whatever scale you set in the Inspector
+        initialScale = transform.localScale;
+    }
+
     void Update()
     {
         if (patrolDestination == 0)
@@ -13,7 +21,8 @@ public class MonsterMovement : MonoBehaviour
             transform.position = Vector2.MoveTowards(transform.position, patrolPoints[0].position, moveSpeed * Time.deltaTime);
             if (Vector2.Distance(transform.position, patrolPoints[0].position) < .2f)
             {
-                transform.localScale = new Vector3(1, 1, 1);
+                // Keeps original size, faces positive X
+                transform.localScale = new Vector3(Mathf.Abs(initialScale.x), initialScale.y, initialScale.z);
                 patrolDestination = 1;
             }
         }
@@ -23,7 +32,8 @@ public class MonsterMovement : MonoBehaviour
             transform.position = Vector2.MoveTowards(transform.position, patrolPoints[1].position, moveSpeed * Time.deltaTime);
             if (Vector2.Distance(transform.position, patrolPoints[1].position) < .2f)
             {
-                transform.localScale = new Vector3(-1, 1, 1);
+                // Keeps original size, faces negative X
+                transform.localScale = new Vector3(-Mathf.Abs(initialScale.x), initialScale.y, initialScale.z);
                 patrolDestination = 0;
             }
         }
@@ -40,7 +50,6 @@ public class MonsterMovement : MonoBehaviour
             {
                 player.KBCounter = player.KBTotalTime;
 
-                // If player is to the left of the enemy, the hit came from the right
                 if (collision.transform.position.x <= transform.position.x)
                 {
                     player.KnockFromRight = true;
