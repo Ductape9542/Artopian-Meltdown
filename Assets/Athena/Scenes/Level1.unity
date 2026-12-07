@@ -721,8 +721,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 250155068}
   m_CullTransparentMesh: 1
-<<<<<<< HEAD
-=======
 --- !u!1 &273761335
 GameObject:
   m_ObjectHideFlags: 0
@@ -902,7 +900,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
->>>>>>> 2f3642395da6bb04e6da102a842810cbf31fd7cf
 --- !u!1 &296574447
 GameObject:
   m_ObjectHideFlags: 0
@@ -7394,10 +7391,6 @@ SceneRoots:
   - {fileID: 618116161}
   - {fileID: 1296939472}
   - {fileID: 1397285320}
-<<<<<<< HEAD
-  - {fileID: 4703449790858853630}
-=======
   - {fileID: 296465433}
   - {fileID: 1048322795}
   - {fileID: 273761336}
->>>>>>> 2f3642395da6bb04e6da102a842810cbf31fd7cf
