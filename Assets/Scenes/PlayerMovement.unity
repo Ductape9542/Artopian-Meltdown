@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 322277861}
   - component: {fileID: 322277860}
   - component: {fileID: 322277862}
+  - component: {fileID: 322277863}
   m_Layer: 3
   m_Name: Enemy
   m_TagString: Untagged
@@ -258,6 +259,26 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &322277863
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 322277859}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6960929e1bcc77d40b51fb9dfb9ff994, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Stats
+  maxHealth: 5
+  currentHealth: 0
+  maxMana: 1
+  currentMana: 0
+  attackDamage: 3
+  defense: 1
+  currency: 0
+  isDead: 0
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -515,6 +536,7 @@ GameObject:
   - component: {fileID: 1477653562}
   - component: {fileID: 1477653561}
   - component: {fileID: 1477653563}
+  - component: {fileID: 1477653564}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -826,17 +848,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 1477653556}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fae7170b8df2819449ad32645f9886e9, type: 3}
+  m_Script: {fileID: 11500000, guid: 72d205be8ba3a7d42a802a21f393221c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  moveSpeed: 10
-  jumpHeight: 8
-  _boxOffset: {x: 0, y: -1}
-  _boxSize: {x: 0.5, y: 0.1}
-  _boxLayer:
-    serializedVersion: 2
-    m_Bits: 64
-  direction: {x: 0, y: 0}
+  damage: 0
+  playerHealth: {fileID: 0}
+  playerMovement: {fileID: 0}
 --- !u!114 &1477653563
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -853,6 +870,26 @@ MonoBehaviour:
   attackLayer:
     serializedVersion: 2
     m_Bits: 8
+--- !u!114 &1477653564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1477653556}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6960929e1bcc77d40b51fb9dfb9ff994, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Stats
+  maxHealth: 0
+  currentHealth: 0
+  maxMana: 0
+  currentMana: 0
+  attackDamage: 0
+  defense: 0
+  currency: 0
+  isDead: 0
 --- !u!1 &1942216226
 GameObject:
   m_ObjectHideFlags: 0

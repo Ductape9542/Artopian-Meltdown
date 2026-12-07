@@ -1,9 +1,12 @@
 using System;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using static UnityEngine.RuleTile.TilingRuleOutput;
 
 public class PlatformerMovement : MonoBehaviour
 {
+    [SerializeField] private AudioClip jumpClip;
     [Header("Movement & Jump")]
     public float movespeed;
     public float jumpHight;
