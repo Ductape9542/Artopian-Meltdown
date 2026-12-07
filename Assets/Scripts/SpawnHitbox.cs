@@ -23,6 +23,7 @@ public class SpawnHitbox : MonoBehaviour
         {
             Debug.Log(hit.collider.gameObject.name);
             Destroy(hit.collider.gameObject, 0);
+           
         }
     }
 
