@@ -8316,6 +8316,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0074fab52edf884469931157fdaba695, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
+  jumpClip: {fileID: 0}
   movespeed: 7
   jumpHight: 10
   maxJumps: 2
@@ -8502,7 +8503,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c5dcaeb20be53a409acb51050f4aba6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerRespawn
-  maxHits: 2
+  maxHits: 3
   hitCooldown: 0.5
   startPoint: {fileID: 2058733476}
   respawnFreezeTime: 0.5

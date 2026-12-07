@@ -879,12 +879,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cdf5c014898cd3446b18e078d5dfe6eb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundManager
-  soundList:
-  - {fileID: 8300000, guid: 47f170092984d0b47981ee293ba9e40a, type: 3}
-  - {fileID: 8300000, guid: a4d3e71ccd41a8844aeee52526eb7ef6, type: 3}
-  - {fileID: 8300000, guid: c868cf8e63db7c04a9281abfa088aae2, type: 3}
-  - {fileID: 8300000, guid: be504267184f3114ea4f3acc1fd3f2e3, type: 3}
-  - {fileID: 8300000, guid: 40c7c210ca5fb2d42bb4b6bd2f3fa7fe, type: 3}
 --- !u!4 &296465433
 Transform:
   m_ObjectHideFlags: 0
@@ -4535,7 +4529,6 @@ GameObject:
   - component: {fileID: 775306567}
   - component: {fileID: 775306566}
   - component: {fileID: 775306570}
-  - component: {fileID: 775306571}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -4621,7 +4614,6 @@ RectTransform:
   m_Children:
   - {fileID: 1889275196}
   - {fileID: 1286652318}
-  - {fileID: 1775887457}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -6067,7 +6059,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c5dcaeb20be53a409acb51050f4aba6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerRespawn
-  maxHits: 2
+  maxHits: 3
   hitCooldown: 0.5
   startPoint: {fileID: 273761336}
   respawnFreezeTime: 0.5
@@ -7394,3 +7386,5 @@ SceneRoots:
   - {fileID: 296465433}
   - {fileID: 1048322795}
   - {fileID: 273761336}
+  - {fileID: 4703449790858853630}
+  - {fileID: 1942832773}
