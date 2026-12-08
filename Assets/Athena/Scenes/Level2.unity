@@ -266,7 +266,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 5074974979057391487, guid: db90c88fa676419408069d8a3362efa6, type: 3}
+  m_Sprite: {fileID: -7378406826234069785, guid: db90c88fa676419408069d8a3362efa6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -822,7 +822,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 4340217935402145652, guid: 58c0459284d16f0468475e2b3a25d9f7, type: 3}
+  m_Sprite: {fileID: 5173832753981185945, guid: 58c0459284d16f0468475e2b3a25d9f7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2023,7 +2023,7 @@ MonoBehaviour:
         m_MethodName: set_sprite
         m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: -4350622413256483454, guid: 58c0459284d16f0468475e2b3a25d9f7, type: 3}
+          m_ObjectArgument: {fileID: 1757341290136752366, guid: 58c0459284d16f0468475e2b3a25d9f7, type: 3}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
@@ -7625,7 +7625,7 @@ MonoBehaviour:
         m_MethodName: set_sprite
         m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: -4350622413256483454, guid: 58c0459284d16f0468475e2b3a25d9f7, type: 3}
+          m_ObjectArgument: {fileID: 1757341290136752366, guid: 58c0459284d16f0468475e2b3a25d9f7, type: 3}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
@@ -21523,7 +21523,7 @@ MonoBehaviour:
         m_MethodName: set_sprite
         m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: -4350622413256483454, guid: 58c0459284d16f0468475e2b3a25d9f7, type: 3}
+          m_ObjectArgument: {fileID: 1757341290136752366, guid: 58c0459284d16f0468475e2b3a25d9f7, type: 3}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
