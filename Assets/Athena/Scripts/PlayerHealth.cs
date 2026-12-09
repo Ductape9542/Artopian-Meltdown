@@ -3,8 +3,8 @@ using UnityEngine;
 
 public class PlayerHealth : MonoBehaviour
 {
-    public int maxHealth = 10;
-    public int health;
+    public float maxHealth = 10;
+    public float health;
 
     internal void TakeDamage(int damage)
     {
