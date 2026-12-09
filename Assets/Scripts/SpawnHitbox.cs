@@ -22,7 +22,13 @@ public class SpawnHitbox : MonoBehaviour
         if (hit)
         {
             Debug.Log(hit.collider.gameObject.name);
+
             Destroy(hit.collider.gameObject, 0);
+            if (hit.collider.TryGetComponent(out Stats targetStats) && TryGetComponent(out Stats playerStats))
+            {
+                float calculatedDamage = playerStats.damage - targetStats.defense;
+                targetStats.currentHealth -= calculatedDamage;
+            }
            
         }
     }
