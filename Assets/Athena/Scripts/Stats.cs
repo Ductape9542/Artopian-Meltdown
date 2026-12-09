@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class Stats : MonoBehaviour
 {
-    internal readonly float damage;
     [Header("Bars")]
 
    [Tooltip("This entity's max health.")] [Range(1, 100)] public float maxHealth;
@@ -19,26 +18,6 @@ public class Stats : MonoBehaviour
     [Header("Miscellaneous")]
 
     [Tooltip("How much currency this entity has.")] public int currency;
+
     [Tooltip("Wheter or not this entity is dead.")] public bool isDead;
-
-    private void Start()
-    {
-        currentHealth = maxHealth;
-        currentMana = maxMana;
-    }
-    private void Update()
-    {
-        if (currentHealth <= 0)
-        {
-            Destroy(gameObject);
-        }
-
-        if (currentHealth > maxHealth)
-            currentHealth = maxHealth;
-        
-
-        if (currentMana > maxMana)
-            currentMana = maxMana;
-        
-    }
 }
