@@ -2,3 +2,6 @@
 
 # IDE0022: Use block body for method
 dotnet_diagnostic.IDE0022.severity = silent
+
+# Default severity for analyzer diagnostics with category 'Serialization'
+dotnet_analyzer_diagnostic.category-Serialization.severity = none
