@@ -104,8 +104,7 @@ public class PlatformerMovement : MonoBehaviour
             }
         }
     }
-    // play sound FX
-   
+    
 
     private void FixedUpdate()
     {
