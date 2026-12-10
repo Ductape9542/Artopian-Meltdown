@@ -12,6 +12,8 @@ public class PlayerRespawn : MonoBehaviour
 
     [Header("Respawn Settings")]
     public PlatformerMovement movementScript;
+    [Header("Player Health")]
+    public PlayerHealth playerHealth;
 
     private bool isRespawning = false;
 
@@ -58,6 +60,7 @@ public class PlayerRespawn : MonoBehaviour
 
         lastHitTime = Time.time;
         currentHits++;
+        playerHealth.health = playerHealth.health - 1;
         Debug.Log("Player hit! Hits taken: " + currentHits + " / " + maxHits);
 
         if (currentHits >= maxHits)

@@ -17,13 +17,12 @@ public class SpawnHitbox : MonoBehaviour
     
     public void Attack(InputAction.CallbackContext ctx)
     {
-        RaycastHit2D hit = Physics2D.CircleCast(transform.position + (Vector3)platformer.direction, attackRadius, Vector2.zero, 0, attackLayer);
+        RaycastHit2D hit = Physics2D.CircleCast(transform.position + (Vector3)platformer.direction, attackRadius, Vector2.zero, 0, attackLayer );
 
         if (hit)
         {
             Debug.Log(hit.collider.gameObject.name);
             Destroy(hit.collider.gameObject, 0);
-           
         }
     }
 
