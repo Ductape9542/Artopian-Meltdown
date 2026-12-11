@@ -725,7 +725,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
   pointA: {fileID: 1952211047}
   pointB: {fileID: 707551280}
-  moveSpeed: 3
+  moveSpeed: 4
 --- !u!50 &189274880
 Rigidbody2D:
   serializedVersion: 5
@@ -2512,7 +2512,7 @@ Transform:
   m_GameObject: {fileID: 707551279}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -9.65, y: 1.01, z: 0}
+  m_LocalPosition: {x: -9, y: 1.01, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -13817,7 +13817,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 6873518714072562721, guid: 0342c172b5676f8488b20e0c92cd3aa6, type: 3}
+  m_Sprite: {fileID: -249482549868451931, guid: 982cc4e9056fe2d41add59bdfd055f16, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
