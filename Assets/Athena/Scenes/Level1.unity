@@ -6289,8 +6289,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1048322795}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-<<<<<<< HEAD
-=======
 --- !u!1 &1336688247
 GameObject:
   m_ObjectHideFlags: 0
@@ -6434,7 +6432,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
->>>>>>> e5e57ed1dde55c6e0b4838731ecced3b8535f46f
 --- !u!1 &1354983250
 GameObject:
   m_ObjectHideFlags: 0
@@ -7867,9 +7864,4 @@ SceneRoots:
   - {fileID: 1397285320}
   - {fileID: 1048322795}
   - {fileID: 273761336}
-<<<<<<< HEAD
-  - {fileID: 198583695155239830}
-  - {fileID: 1222830629}
-=======
   - {fileID: 1336688250}
->>>>>>> e5e57ed1dde55c6e0b4838731ecced3b8535f46f
