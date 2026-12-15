@@ -75,7 +75,7 @@ public class PlatformerMovement : MonoBehaviour
             rb2d.linearVelocityY = jumpHight;
             jumpsRemaining--;
             platformVelocityX = 0f;
-          
+            SoundEffectManager.Play("Jump");
         }
     }
 
