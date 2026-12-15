@@ -32,7 +32,7 @@ public class Door : MonoBehaviour
     {
         isOpen = true;
         targetPosition = closedPosition + openOffset;
-        SoundEffectManager.Play("Door");
+       
     }
 
     [SerializeField] private Collider2D solidCollider;

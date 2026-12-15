@@ -15,7 +15,7 @@ public class Stats : MonoBehaviour
 
     [Tooltip("This entity's damage output.")] public float attackDamage;
     [Tooltip("This entity's defense. Defense is subtracted from damage.")] public float defense;
-
+    
 
     [Header("Miscellaneous")]
 
