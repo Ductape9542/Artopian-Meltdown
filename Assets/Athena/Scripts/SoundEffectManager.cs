@@ -1,3 +1,4 @@
+using System;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
@@ -43,18 +44,22 @@ public class SoundEffectManager : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        sfxSlider.onValueChanged.AddListener(delegate { OnValueChanged(); });
-    }
-   
-    public static void SetVolume(float volume)
-    {
-        audioSource.volume = volume;
+        if (sfxSlider != null)
+        {
+            sfxSlider.onValueChanged.AddListener(delegate { OnValueChanged(); });
+        }
     }
 
     public void OnValueChanged()
     {
-        SetVolume(sfxSlider.value);
+        if (sfxSlider != null)
+        {
+            SetVolume(sfxSlider.value);
+        }
     }
 
-    
+    private void SetVolume(float value)
+    {
+        throw new NotImplementedException();
+    }
 }
