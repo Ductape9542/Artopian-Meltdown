@@ -5872,9 +5872,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 1296939465}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a569c3b8c21136443bbcd4919a5cf701, type: 3}
+  m_Script: {fileID: 11500000, guid: bc48dbe0c3db2ae45a1113123ce09de5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnHitbox
+  attackRadius: 1.5
+  attackLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!114 &1296939467
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7798,7 +7802,7 @@ PrefabInstance:
     - target: {fileID: 6076605440133714993, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
       propertyPath: sfxSlider
       value: 
-      objectReference: {fileID: 752019995}
+      objectReference: {fileID: 0}
     - target: {fileID: 7467952814779887053, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 18.70521
@@ -7865,3 +7869,4 @@ SceneRoots:
   - {fileID: 1048322795}
   - {fileID: 273761336}
   - {fileID: 1336688250}
+  - {fileID: 198583695155239830}
