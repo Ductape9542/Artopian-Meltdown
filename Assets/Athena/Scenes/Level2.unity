@@ -2267,7 +2267,7 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
-          m_BoolArgument: 0
+          m_BoolArgument: 1
         m_CallState: 2
 --- !u!114 &464279002
 MonoBehaviour:
@@ -8848,12 +8848,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0074fab52edf884469931157fdaba695, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  jumpClip: {fileID: 0}
+  jumpClip: {fileID: 8300000, guid: 47f170092984d0b47981ee293ba9e40a, type: 3}
   movespeed: 7
   jumpHight: 12
   maxJumps: 2
   rb2d: {fileID: 1084671364}
-  jumpSoundClip: {fileID: 0}
+  jumpSoundClip: {fileID: 8300000, guid: 47f170092984d0b47981ee293ba9e40a, type: 3}
   KBForce: {x: 25, y: 15}
   KBCounter: 0
   KBTotalTime: 0.6
@@ -21449,6 +21449,90 @@ PrefabInstance:
       propertyPath: m_Name
       value: SoundEffectManager
       objectReference: {fileID: 0}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: soundEffectGRoups.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: soundEffectGRoups.Array.data[0].name
+      value: Jump
+      objectReference: {fileID: 0}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: soundEffectGRoups.Array.data[1].name
+      value: Button
+      objectReference: {fileID: 0}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: soundEffectGRoups.Array.data[2].name
+      value: Door
+      objectReference: {fileID: 0}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: soundEffectGRoups.Array.data[3].name
+      value: Hit
+      objectReference: {fileID: 0}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: soundEffectGRoups.Array.data[4].name
+      value: Explosion
+      objectReference: {fileID: 0}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: soundEffectGRoups.Array.data[0].audioClips.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: soundEffectGRoups.Array.data[1].audioClips.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: soundEffectGRoups.Array.data[2].audioClips.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: soundEffectGRoups.Array.data[3].audioClips.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: soundEffectGRoups.Array.data[4].audioClips.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: 'soundEffectGRoups.Array.data[0].audioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 47f170092984d0b47981ee293ba9e40a, type: 3}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: 'soundEffectGRoups.Array.data[0].audioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: cfe05bc8b6329314798900f08654b445, type: 3}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: 'soundEffectGRoups.Array.data[1].audioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: c868cf8e63db7c04a9281abfa088aae2, type: 3}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: 'soundEffectGRoups.Array.data[1].audioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: e39e0025d8722ac4984489e7755e82d3, type: 3}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: 'soundEffectGRoups.Array.data[2].audioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: be504267184f3114ea4f3acc1fd3f2e3, type: 3}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: 'soundEffectGRoups.Array.data[2].audioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 7d5e57f3406ede24a88b158ca6f50575, type: 3}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: 'soundEffectGRoups.Array.data[3].audioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 9a49690a562470b42933b5860ce40a32, type: 3}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: 'soundEffectGRoups.Array.data[3].audioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 16ce67bf9fb7c994197776a6b1fb57ee, type: 3}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: 'soundEffectGRoups.Array.data[4].audioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 40c7c210ca5fb2d42bb4b6bd2f3fa7fe, type: 3}
+    - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      propertyPath: 'soundEffectGRoups.Array.data[4].audioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 16ce67bf9fb7c994197776a6b1fb57ee, type: 3}
     - target: {fileID: 7467952814779887053, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3605.3157

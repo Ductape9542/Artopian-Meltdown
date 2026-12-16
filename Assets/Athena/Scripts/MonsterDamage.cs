@@ -16,6 +16,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
             if(collision.transform.position.x <= transform.position.x)
             {
                 PlayerMovement.KnockFromRight = true;
+                SoundEffectManager.Play("Attack");
             }
             playerMovement.KBCounter = playerMovement.KBTotalTime;
             if (collision.transform.position.x <= transform.position.x)

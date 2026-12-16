@@ -28,8 +28,14 @@ public class SoundEffectManager : MonoBehaviour
 
     public static void Play(string soundName)
     {
+        if (Instance == null || SoundEffectLibrary == null || audioSource == null)
+        {
+            Debug.LogWarning($"SoundEffectManager not ready when trying to play '{soundName}'.");
+            return;
+        }
+
         AudioClip audioClip = SoundEffectLibrary.GetRandomClip(soundName);
-        if(audioClip != null)
+        if (audioClip != null)
         {
             audioSource.PlayOneShot(audioClip);
         }
@@ -49,4 +55,6 @@ public class SoundEffectManager : MonoBehaviour
     {
         SetVolume(sfxSlider.value);
     }
+
+    
 }

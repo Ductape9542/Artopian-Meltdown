@@ -72,6 +72,8 @@ public class PlatformerMovement : MonoBehaviour
         // Activates immediately every time Space is pressed down, as long as jumps remain
         if (ctx.started && jumpsRemaining > 0)
         {
+            if (rb2d == null) Debug.LogError("rb2d is null!", this);
+
             rb2d.linearVelocityY = jumpHight;
             jumpsRemaining--;
             platformVelocityX = 0f;
