@@ -797,6 +797,7 @@ GameObject:
   - component: {fileID: 189274876}
   - component: {fileID: 189274880}
   - component: {fileID: 189274879}
+  - component: {fileID: 189274881}
   m_Layer: 6
   m_Name: Moving Platform
   m_TagString: Player
@@ -968,6 +969,43 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!251 &189274881
+PlatformEffector2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 189274875}
+  m_Enabled: 1
+  m_UseColliderMask: 1
+  m_ColliderMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RotationalOffset: 0
+  m_UseOneWay: 1
+  m_UseOneWayGrouping: 0
+  m_SurfaceArc: 180
+  m_UseSideFriction: 0
+  m_UseSideBounce: 0
+  m_SideArc: 1
+--- !u!1 &190288428 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 492826576060858208, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+  m_PrefabInstance: {fileID: 1793569264}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &190288433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 190288428}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca3bfe84ba7917c4ea144a1a79f7fd98, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundEffectManager
+  sfxSlider: {fileID: 0}
 --- !u!1 &202216342
 GameObject:
   m_ObjectHideFlags: 0
@@ -1745,6 +1783,7 @@ GameObject:
   - component: {fileID: 338225125}
   - component: {fileID: 338225129}
   - component: {fileID: 338225128}
+  - component: {fileID: 338225130}
   m_Layer: 6
   m_Name: Moving Platform (3)
   m_TagString: Player
@@ -1915,6 +1954,25 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!251 &338225130
+PlatformEffector2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 338225124}
+  m_Enabled: 1
+  m_UseColliderMask: 1
+  m_ColliderMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RotationalOffset: 0
+  m_UseOneWay: 1
+  m_UseOneWayGrouping: 0
+  m_SurfaceArc: 180
+  m_UseSideFriction: 0
+  m_UseSideBounce: 0
+  m_SideArc: 1
 --- !u!1 &349791498
 GameObject:
   m_ObjectHideFlags: 0
@@ -20244,6 +20302,7 @@ GameObject:
   - component: {fileID: 1516644739}
   - component: {fileID: 1516644743}
   - component: {fileID: 1516644742}
+  - component: {fileID: 1516644744}
   m_Layer: 6
   m_Name: Moving Platform (1)
   m_TagString: Player
@@ -20414,6 +20473,25 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!251 &1516644744
+PlatformEffector2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1516644738}
+  m_Enabled: 1
+  m_UseColliderMask: 1
+  m_ColliderMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RotationalOffset: 0
+  m_UseOneWay: 1
+  m_UseOneWayGrouping: 0
+  m_SurfaceArc: 180
+  m_UseSideFriction: 0
+  m_UseSideBounce: 0
+  m_SideArc: 1
 --- !u!1 &1536325820
 GameObject:
   m_ObjectHideFlags: 0
@@ -21471,7 +21549,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
       propertyPath: soundEffectGRoups.Array.data[4].name
-      value: Explosion
+      value: Attack
       objectReference: {fileID: 0}
     - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
       propertyPath: soundEffectGRoups.Array.data[0].audioClips.Array.size
@@ -21528,7 +21606,7 @@ PrefabInstance:
     - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
       propertyPath: 'soundEffectGRoups.Array.data[4].audioClips.Array.data[0]'
       value: 
-      objectReference: {fileID: 8300000, guid: 40c7c210ca5fb2d42bb4b6bd2f3fa7fe, type: 3}
+      objectReference: {fileID: 8300000, guid: 2aefd27832bdc6c45be90cb3868820a7, type: 3}
     - target: {fileID: 1848450450029678371, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
       propertyPath: 'soundEffectGRoups.Array.data[4].audioClips.Array.data[1]'
       value: 
@@ -21573,10 +21651,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 6076605440133714993, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 492826576060858208, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 190288433}
   m_SourcePrefab: {fileID: 100100000, guid: 11c41b41ec79cbc4eb40faac82ae211f, type: 3}
 --- !u!1001 &1793950560
 PrefabInstance:
@@ -22282,6 +22364,7 @@ GameObject:
   - component: {fileID: 1855814441}
   - component: {fileID: 1855814445}
   - component: {fileID: 1855814444}
+  - component: {fileID: 1855814446}
   m_Layer: 6
   m_Name: Moving Platform (2)
   m_TagString: Player
@@ -22452,6 +22535,25 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!251 &1855814446
+PlatformEffector2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1855814440}
+  m_Enabled: 1
+  m_UseColliderMask: 1
+  m_ColliderMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RotationalOffset: 0
+  m_UseOneWay: 1
+  m_UseOneWayGrouping: 0
+  m_SurfaceArc: 180
+  m_UseSideFriction: 0
+  m_UseSideBounce: 0
+  m_SideArc: 1
 --- !u!1 &1907469468
 GameObject:
   m_ObjectHideFlags: 0
@@ -42444,6 +42546,7 @@ GameObject:
   - component: {fileID: 1933854563}
   - component: {fileID: 1933854567}
   - component: {fileID: 1933854566}
+  - component: {fileID: 1933854568}
   m_Layer: 6
   m_Name: Moving Platform (4)
   m_TagString: Player
@@ -42614,6 +42717,25 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!251 &1933854568
+PlatformEffector2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1933854562}
+  m_Enabled: 1
+  m_UseColliderMask: 1
+  m_ColliderMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RotationalOffset: 0
+  m_UseOneWay: 1
+  m_UseOneWayGrouping: 0
+  m_SurfaceArc: 180
+  m_UseSideFriction: 0
+  m_UseSideBounce: 0
+  m_SideArc: 1
 --- !u!1 &1952211046
 GameObject:
   m_ObjectHideFlags: 0
