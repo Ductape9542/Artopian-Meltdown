@@ -8695,6 +8695,7 @@ GameObject:
   - component: {fileID: 1084671361}
   - component: {fileID: 1084671368}
   - component: {fileID: 1084671369}
+  - component: {fileID: 1084671370}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -8893,6 +8894,9 @@ MonoBehaviour:
   jumpHight: 12
   maxJumps: 2
   rb2d: {fileID: 1084671364}
+  animator: {fileID: 1084671370}
+  spriteRenderer: {fileID: 1084671366}
+  transform: {fileID: 1084671367}
   jumpSoundClip: {fileID: 8300000, guid: 47f170092984d0b47981ee293ba9e40a, type: 3}
   KBForce: {x: 25, y: 15}
   KBCounter: 0
@@ -9079,6 +9083,28 @@ MonoBehaviour:
   hitCooldown: 0.5
   movementScript: {fileID: 1084671363}
   playerHealth: {fileID: 1084671368}
+--- !u!95 &1084671370
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1084671360}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 2bac74a9decceee4bb32d4733e611ad9, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1105387342
 GameObject:
   m_ObjectHideFlags: 0

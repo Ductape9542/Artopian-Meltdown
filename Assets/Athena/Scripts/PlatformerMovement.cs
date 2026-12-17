@@ -12,6 +12,9 @@ public class PlatformerMovement : MonoBehaviour
     public float jumpHight;
     public int maxJumps = 2; // 2 = normal jump + 1 double jump
     public Rigidbody2D rb2d;
+    public Animator animator;
+    public SpriteRenderer spriteRenderer;
+    public UnityEngine.Transform transform;
     [SerializeField] private AudioClip jumpSoundClip;
 
     [Header("Knockback")]
@@ -24,6 +27,8 @@ public class PlatformerMovement : MonoBehaviour
     [HideInInspector] public float platformVelocityX = 0f;
 
     private float _movement;
+
+    private float xPosLastFrame;
     private int jumpsRemaining;
     [HideInInspector] public Vector3 direction;
 
@@ -40,28 +45,47 @@ public class PlatformerMovement : MonoBehaviour
 
     void Update()
     {
+    
         if (KBCounter > 0)
         {
             KBCounter -= Time.deltaTime;
         }
+    
     }
-
     public void Move(InputAction.CallbackContext ctx)
     {
         if (!canMove)
         {
             _movement = 0f;
+            animator.SetBool("IsWalking", false);
             direction = Vector3.zero;
             return;
         }
-
         Vector2 input = ctx.ReadValue<Vector2>();
         _movement = input.x * movespeed;
+
+        if (spriteRenderer != null)
+        {
+            if (input.x > 0.01f)
+            {
+                spriteRenderer.flipX = false;
+            }
+            else if (input.x < -0.01f)
+            {
+                spriteRenderer.flipX = true;
+            }
+        }
+      
 
         // Updates direction whenever the player presses left/right (or use 'direction = input;' if you want 0 when stopped)
         if (input != Vector2.zero)
         {
             direction = new Vector3(input.x, input.y, 0f).normalized;
+            animator.SetBool("IsWalking", true);
+        }
+        else
+        {
+            animator.SetBool("IsWalking", false);
         }
     }
 
@@ -77,6 +101,8 @@ public class PlatformerMovement : MonoBehaviour
             rb2d.linearVelocityY = jumpHight;
             jumpsRemaining--;
             platformVelocityX = 0f;
+            animator.SetBool("IsGrounded", false);
+            animator.SetTrigger("Jump");
             SoundEffectManager.Play("Jump");
         }
     }
@@ -92,6 +118,7 @@ public class PlatformerMovement : MonoBehaviour
         if (rb2d.linearVelocityY <= 0.1f)
         {
             ResetJumpsOnGround(collision);
+            animator.SetBool("IsGrounded", true);
         }
     }
 
