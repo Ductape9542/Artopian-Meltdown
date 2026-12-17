@@ -12,6 +12,7 @@ public class UiPopUp : MonoBehaviour
     {
         onEnter.Invoke();
         StartCoroutine(Delay());
+        SoundEffectManager.Play("Explosion");
     }
     private void OnTriggerExit2D(Collider2D collision)
     {
